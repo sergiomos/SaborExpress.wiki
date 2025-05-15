@@ -38,3 +38,6 @@ Desenvolvimento de um aplicativo de receitas em React Native que oferece uma exp
 ### Modo de Preparo
 - Transformação da lista de ingredientes em checklist interativo durante o preparo
 - Interface intuitiva para acompanhamento do processo
+
+## Feito por:
+- Sérgio Martins de Oliveira Santos RA: 22.222.021-2
